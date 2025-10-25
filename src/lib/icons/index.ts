@@ -1,0 +1,11 @@
+export { default as TaskIcon } from './task-icon.svelte';
+export { default as ClipboardClockIcon } from './clipboard-clock.svelte';
+export { default as CircleCheckIcon } from './circle-check.svelte';
+export { default as ClipboardPenIcon } from './clipboard-pen.svelte';
+export { default as SquarePenIcon } from './square-pen.svelte';
+export { default as TrashIcon } from './trash.svelte';
+export { default as CircleCheckFillIcon } from './circle-check-fill.svelte';
+export { default as InfoFillIcon } from './info-fill.svelte';
+export { default as ErrorRoundedFillIcon } from './error-rounded-fill.svelte';
+export { default as WarningFillIcon } from './warning-fill.svelte';
+export { default as SearchXIcon } from './search-x-.svelte';
