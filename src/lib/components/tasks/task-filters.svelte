@@ -42,16 +42,18 @@
 	</div>
 </div>
 
-<Modal
-	isOpen={openModal}
-	onClose={() => (openModal = false)}
-	title="Add Task"
-	description="Fill in the details below to create a new task."
-	size="lg"
->
-	{#snippet content()}
-		<div class="mt-3">
-			<TaskForm onClose={() => (openModal = false)} />
-		</div>
-	{/snippet}
-</Modal>
+{#if openModal}
+	<Modal
+		isOpen={openModal}
+		onClose={() => (openModal = false)}
+		title="Add Task"
+		description="Fill in the details below to create a new task."
+		size="lg"
+	>
+		{#snippet content()}
+			<div class="mt-3">
+				<TaskForm onClose={() => (openModal = false)} />
+			</div>
+		{/snippet}
+	</Modal>
+{/if}

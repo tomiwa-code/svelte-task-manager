@@ -161,24 +161,28 @@
 	{/if}
 </div>
 
-<Modal
-	isOpen={openModal}
-	onClose={() => (openModal = false)}
-	title="Delete Task"
-	description="Are you sure you want to delete this task. Once you do there's no going back."
-	size="lg"
->
-	{#snippet content()}
-		<div class="mt-5 flex w-full items-center justify-end gap-x-3">
-			<Button
-				onclick={() => (openModal = false)}
-				variant={'ghost'}
-				class="text-gray-600 hover:bg-gray-100"
-			>
-				Cancel
-			</Button>
+{#if openModal}
+	<Modal
+		isOpen={openModal}
+		onClose={() => (openModal = false)}
+		title="Delete Task"
+		description="Are you sure you want to delete this task. Once you do there's no going back."
+		size="lg"
+	>
+		{#snippet content()}
+			<div class="mt-5 flex w-full items-center justify-end gap-x-3">
+				<Button
+					onclick={() => (openModal = false)}
+					variant={'ghost'}
+					class="text-gray-600 hover:bg-gray-100"
+				>
+					Cancel
+				</Button>
 
-			<Button type="submit" onclick={handleDeleteTask} class="bg-red-500 text-white">Delete</Button>
-		</div>
-	{/snippet}
-</Modal>
+				<Button type="submit" onclick={handleDeleteTask} class="bg-red-500 text-white"
+					>Delete</Button
+				>
+			</div>
+		{/snippet}
+	</Modal>
+{/if}
